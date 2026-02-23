@@ -23,7 +23,23 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en"> <head>
+      <meta name="google-site-verification" content="HUUnyd8bcWnEcxuznI-WwCU1EfaaLSnxZhCHlXoWwpY" />
+    {/* Page title */}
+    <title>Bonaventure Management | Airbnb Property Management</title>
+
+    {/* SEO meta tags */}
+    <meta name="description" content="Reliable and flexible property management support for Airbnb hosts in Denver and Colorado mountain towns. Stay hands-on while we handle the details." />
+    <meta name="keywords" content="Airbnb, property management, Denver, vacation rentals, guest management, turnover services" />
+    <meta name="author" content="Vanessa Bonaventura" />
+
+    {/* Social sharing tags */}
+    <meta property="og:title" content="Bonaventure Management | Airbnb Property Management" />
+    <meta property="og:description" content="Reliable and flexible property management support for Airbnb hosts in Denver and Colorado mountain towns." />
+    <meta property="og:image" content="/bonaventure-management-logo.png" />
+    <meta property="og:url" content="https://bonaventure-management.vercel.app" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
