@@ -45,22 +45,20 @@ className="h-40 sm:h-40 md:h-48 w-auto"
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
-                title: "Turnover Services",
+                title: "Turnover Coordination",
                 items: [
                   "Scheduling and monitoring cleaning services",
                   "Linen & towel reset",
                   "Restocking essentials",
-                  "Detailed inspection",
+                  "Turn over property checks",
                 ],
               },
               {
                 title: "Guest Management",
                 items: [
-                  "In-person guest welcome",
-                  "Key exchange or smart lock support",
-                  "Walkthrough & house rules overview",
-                  "After-hours availability",
                   "24/7 guest communication & support",
+                  "Check- In coordination",
+                  "Review management",
                 ],
               },
               {
